@@ -10,7 +10,7 @@ const makeRequest = async (inputText) => {
     }, {
       headers: {
         Accept: 'application/json',
-        Authorization: `Bearer ${process.env.REACT_APP_GPT_API_KEY}`, // You gpt api in .env
+        Authorization: `Bearer ${import.meta.env.VITE_GPT_API_KEY}`, // You gpt api in .env
         "Content-Type": 'application/json'
       }
     });
